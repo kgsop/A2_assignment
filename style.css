@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: rgb(35, 35, 179);
+}
+
+.heading {
+    display: flex;
+    justify-content: center;
+    color: rgb(179, 205, 243);
+}
+
+.c {
+    position: relative;
+    background-color: white;
+    height: 200px;
+    border-radius: 14px;
+    margin: 5px;
+   
+}
+.c1{
+    margin-left: 35px;
+}
+.c2{
+    margin-right: 35px;
+}
+input{
+    border: 2px solid rgb(179, 205, 243);
+    width: 80%;
+    height: 30px;
+    
+}
+button{
+    color: white;
+    background-color: orangered;
+    border: solid orangered;
+    border-radius: 5px;
+    height:30px ;
+    width: 70px;
+}
+
+.up{
+    margin: 20px;
+    padding: 0;
+    width: 100%;
+    
+}
+.down{
+    position: absolute;
+    bottom: 20px;
+    margin-left: 20px;
+}
+.big{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-content: center;
+}
+
+.con{
+    background-color: white;
+    width:94.30vw;
+    display: flex;
+    justify-self: center;
+    border-radius: 10px;
+}
+.out{
+    background-color:rgb(2, 2, 76);
+    min-height: 80px;
+    width:100%;
+    border-radius: 5px;
+    color: white;
+    padding: 6px 8px;
+    font-family: "Consolas", "Fira Code", monospace;
+    font-size: 14px;
+    line-height: 1.4;
+    white-space: pre-line;
+    overflow-y: auto;
+}
